@@ -121,6 +121,24 @@ The analysis produced the following findings:
 - November recorded the highest monthly revenue in both observed years.
 - November 2011 revenue was approximately 0.88% lower than November 2010, despite an increase in orders.
 
+## Dashboard Preview
+
+### 1. Dashboard Overview
+![Dashboard Overview](images/dashboard-overview.png)
+
+### 2. Revenue Contribution by Customer Segment
+![Segment Analysis](images/segment-analysis.png)
+
+### 3. Customer Revenue Concentration
+![Customer Concentration](images/customer-concentration.png)
+
+### 4. Cohort Retention Analysis
+![Cohort Retention](images/cohort-retention.png)
+
+### 5. Individual Customer Lookup
+![Customer Lookup](images/customer-lookup.png)
+
+
 ## Interactive Dashboard
 
 The Streamlit dashboard provides:
